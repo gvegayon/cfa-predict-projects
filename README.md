@@ -2,7 +2,7 @@
 
 # Open Source Projects by CDC’s Center for Forecasting and Outbreak Analytics
 
-<sup>(Last updated: 2026-12-23 05:31:02.909638)</sup>
+<sup>(Last updated: 2026-12-25 05:22:23.552107)</sup>
 
 The following is a list of open source projects maintained by the Center
 for Forecasting and Outbreak Analytics
@@ -12,16 +12,16 @@ the Centers for Disease Control and Prevention.
 <table>
 <thead>
 <tr>
-<th style="text-align:left;">
+<th scope="col" style="text-align:left;">
 Title
 </th>
-<th style="text-align:left;">
+<th scope="col" style="text-align:left;">
 Maintainer
 </th>
-<th style="text-align:left;">
+<th scope="col" style="text-align:left;">
 Contributors
 </th>
-<th style="text-align:left;">
+<th scope="col" style="text-align:left;">
 Activity
 </th>
 </tr>
@@ -133,9 +133,9 @@ Bidari</a>
 <a href="https://github.com/apps/pre-commit-ci" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/in/68672?v=4"/></a>
 <a href="https://github.com/SamuelBrand1" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/48288458?v=4"/></a>
 <a href="https://github.com/rajathprabhakar100" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/125780024?v=4"/></a>
+<a href="https://github.com/elray1" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/5132208?v=4"/></a>
 <a href="https://github.com/MayaSal" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/89228904?v=4"/></a>
 <a href="https://github.com/shreeyamhade" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/81065731?v=4"/></a>
-<a href="https://github.com/elray1" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/5132208?v=4"/></a>
 <a href="https://github.com/jessica-davis" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/41526007?v=4"/></a>
 <a href="https://github.com/potnissa" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/117034533?v=4"/></a>
 <a href="https://github.com/dsweber2" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/7095649?v=4"/></a>
@@ -160,17 +160,17 @@ Bidari</a>
 <a href="https://github.com/pulliam-cdc" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/198635090?v=4"/></a>
 <a href="https://github.com/sarahmart" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/144740347?v=4"/></a>
 <a href="https://github.com/annakrystalli" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/5583057?v=4"/></a>
+<a href="https://github.com/RYMIU" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/215972926?v=4"/></a>
+<a href="https://github.com/shubham-forum" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/290229478?v=4"/></a>
 <a href="https://github.com/zkamvar" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/3639446?v=4"/></a>
 <a href="https://github.com/nickreich" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/1280767?v=4"/></a>
-<a href="https://github.com/RYMIU" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/215972926?v=4"/></a>
+<a href="https://github.com/phoebe-lu" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/64121859?v=4"/></a>
 <a href="https://github.com/trobacker" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/25701408?v=4"/></a>
 <a href="https://github.com/cdphmodeling" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/163066448?v=4"/></a>
 <a href="https://github.com/nicodiaaz" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/257149382?v=4"/></a>
 <a href="https://github.com/emprzy" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/100221052?v=4"/></a>
 <a href="https://github.com/kbahl19" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/85771270?v=4"/></a>
-<a href="https://github.com/phoebe-lu" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/64121859?v=4"/></a>
 <a href="https://github.com/neallydare-svg" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/275697310?v=4"/></a>
-<a href="https://github.com/shubham-forum" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/290229478?v=4"/></a>
 </td>
 <td style="text-align:left;">
 <a href='https://github.com/CDCgov/covid19-forecast-hub/commits' target='_blank'><img src="https://img.shields.io/github/last-commit/CDCgov/covid19-forecast-hub.svg"></a><br><a href='https://github.com/CDCgov/covid19-forecast-hub/issues' target='_blank'><img src='https://img.shields.io/github/issues/CDCgov/covid19-forecast-hub.svg'></a><br><a href='https://github.com/CDCgov/covid19-forecast-hub/branches' target='_blank'><img src='https://img.shields.io/github/issues-pr/CDCgov/covid19-forecast-hub.svg'></a><br><a href='https://github.com/CDCgov/covid19-forecast-hub/branches' target='_blank'><img src='https://img.shields.io/badge/branches-30-violet'></a>
