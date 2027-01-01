@@ -2,7 +2,7 @@
 
 # Open Source Projects by CDC’s Center for Forecasting and Outbreak Analytics
 
-<sup>(Last updated: 2026-12-30 05:43:38.274649)</sup>
+<sup>(Last updated: 2027-01-01 06:05:10.652335)</sup>
 
 The following is a list of open source projects maintained by the Center
 for Forecasting and Outbreak Analytics
@@ -122,8 +122,8 @@ Bidari</a>
 <a href="https://github.com/sbidari" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/37636707?v=4"/></a>
 <a href="https://github.com/lshandross" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/57642277?v=4"/></a>
 <a href="https://github.com/O957" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/127630341?v=4"/></a>
-<a href="https://github.com/dylanhmorris" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/8032117?v=4"/></a>
 <a href="https://github.com/atulchin" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/8276400?v=4"/></a>
+<a href="https://github.com/dylanhmorris" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/8032117?v=4"/></a>
 <a href="https://github.com/sfiandrino" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/151559870?v=4"/></a>
 <a href="https://github.com/dshemetov" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/1810426?v=4"/></a>
 <a href="https://github.com/paulocv" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/42674294?v=4"/></a>
@@ -140,10 +140,10 @@ Bidari</a>
 <a href="https://github.com/potnissa" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/117034533?v=4"/></a>
 <a href="https://github.com/dsweber2" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/7095649?v=4"/></a>
 <a href="https://github.com/nikosbosse" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/37978797?v=4"/></a>
-<a href="https://github.com/ShaochongXu7" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/76557448?v=4"/></a>
 <a href="https://github.com/cmu-delphi-deploy-machine" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/77691274?v=4"/></a>
-<a href="https://github.com/damonbayer" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/8095080?v=4"/></a>
+<a href="https://github.com/ShaochongXu7" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/76557448?v=4"/></a>
 <a href="https://github.com/Bohan7" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/71388597?v=4"/></a>
+<a href="https://github.com/damonbayer" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/8095080?v=4"/></a>
 <a href="https://github.com/Dimlitter" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/68945228?v=4"/></a>
 <a href="https://github.com/docxology" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/6911384?v=4"/></a>
 <a href="https://github.com/kp2469-Kaly" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/195923257?v=4"/></a>
@@ -160,14 +160,14 @@ Bidari</a>
 <a href="https://github.com/apps/github-actions" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/in/15368?v=4"/></a>
 <a href="https://github.com/pulliam-cdc" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/198635090?v=4"/></a>
 <a href="https://github.com/sarahmart" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/144740347?v=4"/></a>
-<a href="https://github.com/annakrystalli" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/5583057?v=4"/></a>
-<a href="https://github.com/RYMIU" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/215972926?v=4"/></a>
 <a href="https://github.com/shubham-forum" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/290229478?v=4"/></a>
+<a href="https://github.com/annakrystalli" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/5583057?v=4"/></a>
+<a href="https://github.com/phoebe-lu" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/64121859?v=4"/></a>
+<a href="https://github.com/RYMIU" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/215972926?v=4"/></a>
 <a href="https://github.com/zkamvar" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/3639446?v=4"/></a>
 <a href="https://github.com/nicodiaaz" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/257149382?v=4"/></a>
 <a href="https://github.com/kbahl19" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/85771270?v=4"/></a>
 <a href="https://github.com/nickreich" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/1280767?v=4"/></a>
-<a href="https://github.com/phoebe-lu" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/64121859?v=4"/></a>
 <a href="https://github.com/trobacker" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/25701408?v=4"/></a>
 <a href="https://github.com/cdphmodeling" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/163066448?v=4"/></a>
 <a href="https://github.com/emprzy" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/100221052?v=4"/></a>
@@ -371,7 +371,7 @@ NumPyro.</a>
 <a href="https://github.com/chenyangsu" target="_blank"><img style="border-radius: 50%; width:25px" src="https://avatars.githubusercontent.com/u/38952877?v=4"/></a>
 </td>
 <td style="text-align:left;">
-<a href='https://github.com/CDCgov/pyrenew/commits' target='_blank'><img src="https://img.shields.io/github/last-commit/CDCgov/pyrenew.svg"></a><br><a href='https://github.com/CDCgov/pyrenew/issues' target='_blank'><img src='https://img.shields.io/github/issues/CDCgov/pyrenew.svg'></a><br><a href='https://github.com/CDCgov/pyrenew/branches' target='_blank'><img src='https://img.shields.io/github/issues-pr/CDCgov/pyrenew.svg'></a><br><a href='https://github.com/CDCgov/pyrenew/branches' target='_blank'><img src='https://img.shields.io/badge/branches-15-violet'></a>
+<a href='https://github.com/CDCgov/pyrenew/commits' target='_blank'><img src="https://img.shields.io/github/last-commit/CDCgov/pyrenew.svg"></a><br><a href='https://github.com/CDCgov/pyrenew/issues' target='_blank'><img src='https://img.shields.io/github/issues/CDCgov/pyrenew.svg'></a><br><a href='https://github.com/CDCgov/pyrenew/branches' target='_blank'><img src='https://img.shields.io/github/issues-pr/CDCgov/pyrenew.svg'></a><br><a href='https://github.com/CDCgov/pyrenew/branches' target='_blank'><img src='https://img.shields.io/badge/branches-16-violet'></a>
 </td>
 </tr>
 <tr>
